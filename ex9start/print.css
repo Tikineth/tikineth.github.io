@@ -1,0 +1,23 @@
+#nav{
+	display:none;
+}
+
+#sidebar{
+	display:none;
+}
+
+#footer{
+	display:none;
+}
+img{display:none;}
+
+p{
+	font-size: 1.25em;
+}
+
+body{
+	background-color: black;
+	color: black;
+}
+
+a:after { content: " (" attr(href) ") ";
